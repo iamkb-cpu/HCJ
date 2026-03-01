@@ -1,0 +1,80 @@
+<link rel="stylesheet" href="../css/style.css">
+
+<div class="min-h-screen bg-gradient-main" style="padding: 24px;">
+  <div class="w-7xl">
+    <div class="flex-row">
+
+      <div class="card" style="flex: 1;">
+
+        <div class="input-group" style="margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: #374151;">Time Remaining</span>
+            <span id="timerText" class="text-red">--:--</span>
+          </div>
+          <div style="background: #e5e7eb; height: 8px; border-radius: 4px; margin-top: 8px; overflow: hidden;">
+            <div id="timerBar" style="background: #2563eb; height: 100%; width: 100%; transition: width 1s linear;">
+            </div>
+          </div>
+        </div>
+
+        <h2 id="qHeader" class="title-blue" style="font-size: 1.5rem; margin-bottom: 8px;"></h2>
+        <p id="qText" style="margin-bottom: 20px; font-size: 1.1rem; line-height: 1.6;"></p>
+
+        <button id="flagBtn" onclick="toggleFlag()" class="btn btn-gray"
+          style="width: auto; padding: 4px 12px; margin-bottom: 20px;">
+          Flag for Review
+        </button>
+
+        <div id="dynamicOptions" style="margin-bottom: 30px;"></div>
+
+        <div class="btn-container">
+          <button id="prevBtn" onclick="previous()" class="btn btn-gray">Previous</button>
+          <button id="nextBtn" onclick="next()" class="btn btn-blue">Next</button>
+          <button id="submitBtn" onclick="submitTest()" class="btn btn-red" style="display: none;">Submit Test</button>
+        </div>
+      </div>
+
+      <div class="card" style="width: 250px;">
+        <h3 class="text-center" style="margin-top: 0;">Questions</h3>
+        <div id="palette" class="palette-grid"></div>
+
+        <!-- Color Legend -->
+        <div style="margin-top: 20px; border-top: 1px solid #e5e7eb; padding-top: 14px;">
+          <p
+            style="font-size: 0.75rem; font-weight: 700; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 10px 0;">
+            Legend</p>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span
+                style="width: 18px; height: 18px; border-radius: 50%; background-color: #2563eb; flex-shrink: 0; display: inline-block;"></span>
+              <span style="font-size: 0.8rem; color: #374151;">Current Question</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span
+                style="width: 18px; height: 18px; border-radius: 50%; background-color: #22c55e; flex-shrink: 0; display: inline-block;"></span>
+              <span style="font-size: 0.8rem; color: #374151;">Answered</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span
+                style="width: 18px; height: 18px; border-radius: 50%; background-color: #f87171; flex-shrink: 0; display: inline-block;"></span>
+              <span style="font-size: 0.8rem; color: #374151;">Unanswered</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span
+                style="width: 18px; height: 18px; border-radius: 50%; background-color: #e5e7eb; flex-shrink: 0; display: inline-block; border: 1px solid #d1d5db;"></span>
+              <span style="font-size: 0.8rem; color: #374151;">Not Visited</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span
+                style="width: 18px; height: 18px; border-radius: 50%; background-color: #facc15; flex-shrink: 0; display: inline-block;"></span>
+              <span style="font-size: 0.8rem; color: #374151;">Flagged for Review</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="../vjs/examstate.js"></script>
+<script src="../vjs/test.js"></script>

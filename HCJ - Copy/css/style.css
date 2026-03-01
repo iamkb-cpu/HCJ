@@ -1,0 +1,76 @@
+/* General Reset & Backgrounds */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+}
+
+.bg-gradient-main {
+    background: linear-gradient(to bottom right, #dbeafe, #f3e8ff);
+}
+
+/* Layout Wrappers */
+.min-h-screen { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.flex-row { display: flex; gap: 24px; }
+.full-page-frame { width: 100%; height: 100vh; border: none; }
+
+/* Cards & Containers */
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    padding: 32px;
+}
+
+.w-450 { width: 450px; }
+.w-7xl { max-width: 1280px; width: 100%; margin: 0 auto; }
+
+/* Typography */
+.text-center { text-align: center; }
+.title-blue { color: #1d4ed8; font-size: 1.875rem; font-weight: 700; margin-bottom: 24px; }
+.text-red { color: #dc2626; font-weight: bold; }
+
+/* Form Elements */
+.input-group { margin-bottom: 16px; }
+.input-group label { display: block; color: #374151; margin-bottom: 4px; }
+.input-field {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    padding: 8px 16px;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+.btn-container { display: flex; gap: 16px; margin-top: 24px; }
+.btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition:    0.2s;
+}
+.btn-purple { background: #9333ea; color: white; }
+.btn-blue { background: #2563eb; color: white; }
+.btn-red { background: #dc2626; color: white; }
+.btn-gray { background: #9ca3af; color: white; }
+
+/* Question Palette */
+.palette-grid { display: grid; grid-template-cols: repeat(5, 1fr); gap: 8px; }
+.palette-btn {
+    width: 40px; height: 40px; border-radius: 50%; border: none;
+    font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.bg-answered { background-color: #22c55e; color: white; }
+.bg-flagged { background-color: #facc15; }
+.bg-visited { background-color: #f87171; color: white; }
+.bg-not-visited { background-color: #e5e7eb; }
+
+/* Proctored Overlays */
+.centered-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center;
+}
